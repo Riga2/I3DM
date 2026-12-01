@@ -1,4 +1,4 @@
-# I3DM: Implicit 3D-aware Memory Retrieval and Injection for Consistent Video Scene Generation
+# I3DM: Implicit 3D-aware Memory Retrieval and Injection for Consistent Video Scene Generation (AAAI 2027)
 
 ## [Paper](https://arxiv.org/abs/2603.23413) | [Project page](https://riga2.github.io/i3dm/)
 
